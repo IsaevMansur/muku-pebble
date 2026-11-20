@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <title>up-arrow.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M15.049 4.475 L10.886 10.927 C10.33 11.789 11.116 12.888 12.112 12.639 L13.26 12.352 C13.975 12.173 14.667 12.713 14.667 13.45 L14.667 25.535 C14.667 26.16 15.174 26.667 15.799 26.667 L16.201 26.667 C16.826 26.667 17.333 26.16 17.333 25.535 L17.333 13.45 C17.333 12.713 18.025 12.173 18.74 12.352 L19.888 12.639 C20.884 12.888 21.67 11.789 21.114 10.927 L16.951 4.475 C16.505 3.783 15.495 3.783 15.049 4.475 Z" fill="#302D29" stroke="#F3EBDD" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

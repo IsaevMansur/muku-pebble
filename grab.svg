@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>grab</title>
+  <path id="hand" fill="#F3EBDD" stroke="#302D29" stroke-width="0.9" stroke-linejoin="round"
+        d="M8.4 15.5 V9
+           C8.4 6.95 11.45 6.95 11.45 9 V14.15
+           C11.45 14.9 12.55 14.9 12.55 14.15 V6.4
+           C12.55 4.35 15.6 4.35 15.6 6.4 V13.7
+           C15.6 14.45 16.7 14.45 16.7 13.7 V7
+           C16.7 4.95 19.75 4.95 19.75 7 V14.15
+           C19.75 14.9 20.85 14.9 20.85 14.15 V10.5
+           C20.85 8.45 23.9 8.45 23.9 10.5 V17.2
+           C23.9 24.62 21.3 27.56 17.35 27.56 H14.3
+           C9.15 27.56 7.42 23.07 4.34 19.66
+           C3.34 18.55 2.45 18.01 2.85 16.86
+           C3.25 15.71 4.79 15.37 5.83 16.05
+           C6.49 16.48 6.84 17.16 7.53 17.16
+           C8.22 17.16 8.4 16.4 8.4 15.5 Z"/>
+  <path id="knuckle-marks" d="M12 17.9 v3.1 M16.15 17.9 v3.1 M20.3 17.9 v3.1"
+        fill="none" stroke="#302D29" stroke-width="0.72" stroke-linecap="round"/>
+  <path id="hotspot" d="m16-17h1v1h-1z" display="none" fill="#333" stroke-width="1.07568" transform="rotate(90)" />
+</svg>
