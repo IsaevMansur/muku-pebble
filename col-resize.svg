@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><title>col-resize</title><g fill="#302D29" stroke="#F3EBDD" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"><path d="M16 5 L16 27 M13 11 L8 16 L13 21 M19 11 L24 16 L19 21" fill="none" stroke="#F3EBDD" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 5 L16 27 M13 11 L8 16 L13 21 M19 11 L24 16 L19 21" fill="none" stroke="#302D29" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>col-resize</title>
+  <g fill="#303033" stroke="#e8e8e6" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.205 16.474  Q3.500 16.000 4.205 15.526 L8.295 12.774 Q9.000 12.300 8.801 13.126 L8.549 14.174 Q8.350 15.000 9.200 15.000 L12.200 15.000 Q13.000 15.000 13.000 15.800 L13.000 16.200 Q13.000 17.000 12.200 17.000 L9.200 17.000 Q8.350 17.000 8.549 17.826 L8.801 18.874 Q9.000 19.700 8.295 19.226 Z"/><path d="M27.795 16.474  Q28.500 16.000 27.795 15.526 L23.705 12.774 Q23.000 12.300 23.199 13.126 L23.451 14.174 Q23.650 15.000 22.800 15.000 L19.800 15.000 Q19.000 15.000 19.000 15.800 L19.000 16.200 Q19.000 17.000 19.800 17.000 L22.800 17.000 Q23.650 17.000 23.451 17.826 L23.199 18.874 Q23.000 19.700 23.705 19.226 Z"/><rect x="15.25" y="5.5" width="1.5" height="21" rx="0.75"/>
+  </g>
+</svg>

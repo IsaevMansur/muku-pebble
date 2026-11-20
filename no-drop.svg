@@ -1,4 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><title>no-drop</title><g stroke-linejoin="round" stroke-linecap="round"><g  id="cursor">
-    <path d="M1.333 3.16 L1.333 21.401 C1.333 22.384 2.523 22.876 3.219 22.18 L6.029 19.37 C6.577 18.825 7.499 18.992 7.818 19.696 L11.144 27.047 C11.42 27.657 12.172 27.883 12.738 27.528 L13.652 26.955 C14.125 26.658 14.302 26.056 14.066 25.55 L10.501 17.929 C10.176 17.233 10.641 16.425 11.406 16.36 L15.283 16.024 C16.253 15.94 16.647 14.733 15.915 14.093 L2.708 2.536 C2.172 2.068 1.333 2.447 1.333 3.16 Z" fill="#302D29" stroke="#F3EBDD" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" />
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <title>no-drop.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g id="cursor">
+      <path d="M1.333 3.16 L1.333 21.401 C1.333 22.384 2.523 22.876 3.219 22.18 L6.029 19.37 C6.577 18.825 7.499 18.992 7.818 19.696 L11.144 27.047 C11.42 27.657 12.172 27.883 12.738 27.528 L13.652 26.955 C14.125 26.658 14.302 26.056 14.066 25.55 L10.501 17.929 C10.176 17.233 10.641 16.425 11.406 16.36 L15.283 16.024 C16.253 15.94 16.647 14.733 15.915 14.093 L2.708 2.536 C2.172 2.068 1.333 2.447 1.333 3.16 Z" fill="#303033" stroke="#e8e8e6" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="22.256" cy="22.957" r="4.74" fill="none" stroke="#e8e8e6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="22.256" cy="22.957" r="4.74" fill="#e8e8e6" stroke="#303033" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="18.938" y1="26.275" x2="25.573" y2="19.639" fill="none" stroke="#e8e8e6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="18.969" y1="26.244" x2="25.604" y2="19.609" fill="none" stroke="#303033" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-<circle cx="23" cy="24" r="5" fill="#F3EBDD" stroke="#302D29" stroke-width="0.5"/><path d="M19.5 27.5 L26.5 20.5" stroke="#302D29" stroke-width="0.5"/></g></svg>
+</svg>
