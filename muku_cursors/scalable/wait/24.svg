@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <ns0:title>wait.svg</ns0:title>
+  <ns0:g transform="translate(16 16) scale(1.25) translate(-16 -16)">
+    <ns0:g id="Layer_1" data-name="Layer 1">
+      <ns0:path d="M 26.1 16 A 10.1 10.1 0 1 0 5.9 16 A 10.1 10.1 0 1 0 26.1 16 Z M 23.9 16 A 7.9 7.9 0 1 1 8.1 16 A 7.9 7.9 0 1 1 23.9 16 Z" fill="#e8e8e6" stroke="none" id="track" fill-opacity="0.35" fill-rule="evenodd" />
+      <ns0:path d="M 5.9 16 A 10.1 10.1 0 0 1 16 5.9 A 1.1 1.1 0 0 1 16 8.1 A 7.9 7.9 0 0 0 8.1 16 A 1.1 1.1 0 0 1 5.9 16 Z" fill="#e8e8e6" stroke="none" id="indicator" transform="rotate(270 16 16)" />
+    </ns0:g>
+  </ns0:g>
+</ns0:svg>
